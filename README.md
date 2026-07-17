@@ -1,4 +1,4 @@
-# Goku v1.2 — Sistema de tickets
+# Yuri v1.2 — Sistema de tickets
 
 Sprint 1 (fundação) + Sprint 2 (níveis) + Sprint 3 (**sistema de tickets**):
 membros abrem tickets privados clicando em um painel, a equipe reivindica e
@@ -16,7 +16,7 @@ npm start                # inicia o bot
 ## Estrutura
 
 ```
-goku/
+YuriBot/
 ├── assets/                 # imagens/arquivos estáticos (vazio por enquanto)
 ├── commands/                # 1 subpasta por categoria — auto-carregadas
 │   ├── admin/
@@ -238,8 +238,3 @@ vez de publicar um painel sem nenhum botão.
 Também resolvidos os avisos de depreciação do discord.js: o evento `ready`
 virou `clientReady`, e toda resposta `ephemeral: true` virou
 `flags: MessageFlags.Ephemeral`.
-
-## Próximos passos
-
-Com a Sprint 3 concluída, a **Sprint 4** implementa o sistema de moderação
-(Goku v1.3), seguido de logs (v1.4) e painel administrativo (v1.5).
